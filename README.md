@@ -1,6 +1,6 @@
 # Particle-Planets-Demo
 
-Particle-Planets-Demo 提取了 `Particle-Solar-System` 的核心渲染引擎代码，用于独立展示行星粒子场景的技术实现与二次开发方式。
+此为 Particle-Planets-Demo 的核心渲染引擎代码，用于独立展示行星粒子场景的技术实现与二次开发方式。
 
 线上完整版本：
 [https://tenzindann.github.io/Particle-Planets/](https://tenzindann.github.io/Particle-Planets/)
